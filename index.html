@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="wrapper">
+
+        <div class="hobby">
+            <form>
+                <label for="name">Name:-</label><br>
+                <input type="text" placeholder="abcdf"><br><br>
+
+                <label for="Contact No.">Contact no.:-</label><br>
+                <input type="number" placeholder="1234567890"><br><br>
+
+                <div class="hobby-row">
+                    <label for="your hobby">Your Hobby:-</label><br>
+                    <input type="text">
+                    <button type="button" onclick="myfunction()">+</button>
+                </div>
+            </form>
+        </div>
+        <script>
+            function myfunction() {
+                const node = document.querySelector(".hobby-row");
+                const clone = node.cloneNode(true);
+                document.querySelector(".hobby").append(clone);
+            }
+
+        </script>
+    </div>
+</body>
+
+</html>
